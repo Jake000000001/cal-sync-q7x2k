@@ -19,11 +19,6 @@ BASE = "https://study.hamburgmediaschool.com"
 LOGIN_URL = f"{BASE}/login/index.php"
 OUTPUT_FILE = "schedule.ics"
 
-# Zweite, nur fuer Jakob persoenlich gedachte Ausgabedatei: identisch zu
-# schedule.ics, aber die Elective-Parallelgruppen sind bereits auf seine
-# tatsaechlich gewaehlten Electives reduziert (siehe PERSONAL_ELECTIVE_KEEP).
-PERSONAL_OUTPUT_FILE = "personal.ics"
-
 # Termine, deren Titel (aus dem "Veranstaltung"-Feld) mit einem dieser
 # Texte beginnt, werden komplett aus dem Kalender entfernt (z.B. der
 # woechentliche "frei fuer Studijobs"-Platzhalter).
@@ -31,16 +26,16 @@ FILTER_SUMMARY_PREFIXES = [
     "Studijobs",
 ]
 
-# Moodle listet pro Elective-Slot alle parallel laufenden Gruppen (jeder
-# Student sieht alle, unabhaengig von der eigenen Wahl). Fuer die
-# persoenliche Variante (personal.ics) behalten wir nur die Electives, die
-# Jakob tatsaechlich als Erstwunsch belegt hat; alle anderen Parallelgruppen
-# werden dort rausgefiltert. Schluessel-Woerter muessen im (rohen) Titel
-# vorkommen - Gross-/Kleinschreibung wird ignoriert.
-PERSONAL_ELECTIVE_KEEP = [
-    "Innovationsmanagement",
-    "Digitales Produktmanagement",
-]
+# Track-Kalender (Terme 6 und 7): Moodle liefert alle drei Tracks in einer
+# Datei. Pro Track entsteht eine eigene Datei, in der die Termine der jeweils
+# ANDEREN Tracks fehlen. Erkannt werden Tracks am Stichwort im Titel.
+# schedule.ics bleibt der allgemeine Kalender mit allen Tracks.
+TRACKS = {
+    "da": {"keyword": "Data & Business Analytics", "label": "D&B Analytics"},
+    "sd": {"keyword": "Start-up & Business Development", "label": "Start-Up Dev"},
+    "so": {"keyword": "Social Media & Online-Marketing", "label": "Social & OM"},
+}
+TRACK_FILE_PATTERN = "t-{key}.ics"
 
 # Wie viele Minuten vor jedem Termin eine Erinnerung ausgeloest wird.
 ALARM_MINUTES_BEFORE = 15
@@ -127,17 +122,13 @@ def escape_ics_text(text: str) -> str:
     return text.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,")
 
 
-def process_event_block(block_text: str, filter_prefixes, alarm_minutes: int, address: str, elective_keep=None):
+def process_event_block(block_text: str, filter_prefixes, alarm_minutes: int, address: str, drop_keywords=None):
     """Verarbeitet einen einzelnen BEGIN:VEVENT...END:VEVENT-Block.
     Gibt den (moeglicherweise veraenderten) Block als String zurueck,
     oder None, wenn der Termin komplett entfernt werden soll.
 
-    elective_keep: optionale Liste von Stichwoertern. Wenn gesetzt, werden
-    Termine mit Art=Elective, deren (roher) Titel keines der Stichwoerter
-    enthaelt, zusaetzlich entfernt (fuer die persoenliche Kalendervariante).
-    Wichtig: der Elective-Charakter wird am "Art"-Feld festgemacht, nicht am
-    Titeltext - Moodle schreibt "Elective:" naemlich nur bei manchen
-    Parallelgruppen auch in die "Veranstaltung" (Titel), bei anderen nicht."""
+    drop_keywords: optionale Liste von Stichwoertern. Termine, deren Titel
+    eines davon enthaelt, werden zusaetzlich entfernt (Track-Kalender)."""
     # ICS-Zeilenfaltung aufloesen (RFC5545: Folgezeile beginnt mit Space/Tab).
     unfolded = re.sub(r"\r\n[ \t]", "", block_text)
     lines = unfolded.split("\r\n")
@@ -168,9 +159,8 @@ def process_event_block(block_text: str, filter_prefixes, alarm_minutes: int, ad
     if any(check_value.startswith(p) for p in filter_prefixes):
         return None  # Termin komplett entfernen
 
-    if elective_keep is not None and art.lower() == "elective":
-        if not any(k.lower() in check_value.lower() for k in elective_keep):
-            return None  # nicht gewaehlte Parallelgruppe, fuer persoenliche Variante entfernen
+    if drop_keywords and any(k.lower() in check_value.lower() for k in drop_keywords):
+        return None  # Termin eines anderen Tracks
 
     has_room = bool(room) and room not in ("-", "extern")
     has_note = bool(note) and note != "-"
@@ -211,11 +201,11 @@ def process_event_block(block_text: str, filter_prefixes, alarm_minutes: int, ad
     return "\r\n".join(new_lines) + "\r\n"
 
 
-def transform_ics(ics_text: str, filter_prefixes, alarm_minutes: int, address: str, calendar_name: str, elective_keep=None) -> str:
+def transform_ics(ics_text: str, filter_prefixes, alarm_minutes: int, address: str, calendar_name: str, drop_keywords=None) -> str:
     pattern = re.compile(r"BEGIN:VEVENT\r\n.*?END:VEVENT\r\n", re.S)
 
     def repl(m):
-        result = process_event_block(m.group(0), filter_prefixes, alarm_minutes, address, elective_keep=elective_keep)
+        result = process_event_block(m.group(0), filter_prefixes, alarm_minutes, address, drop_keywords=drop_keywords)
         return result if result is not None else ""
 
     out = pattern.sub(repl, ics_text)
@@ -254,10 +244,6 @@ def main() -> None:
 
     text = content.decode("utf-8", errors="replace")
     transformed = transform_ics(text, FILTER_SUMMARY_PREFIXES, ALARM_MINUTES_BEFORE, HMS_ADDRESS, CALENDAR_NAME)
-    personal_transformed = transform_ics(
-        text, FILTER_SUMMARY_PREFIXES, ALARM_MINUTES_BEFORE, HMS_ADDRESS,
-        "HMS Stundenplan (privat)", elective_keep=PERSONAL_ELECTIVE_KEEP,
-    )
 
     # Nach dem Filtern nochmal pruefen: sollte durch einen Bug ploetzlich
     # (fast) alles rausgefiltert worden sein, lieber abbrechen als eine
@@ -271,29 +257,23 @@ def main() -> None:
         )
         sys.exit(1)
 
-    personal_remaining_events = personal_transformed.count("BEGIN:VEVENT")
-    if personal_remaining_events < 1:
-        print(
-            "Persoenliche Variante: nach dem Filtern sind 0 Termine uebrig geblieben "
-            "- breche ab statt eine kaputte personal.ics zu committen.",
-            file=sys.stderr,
+    outputs = {OUTPUT_FILE: transformed}
+    for key, track in TRACKS.items():
+        others = [t["keyword"] for k, t in TRACKS.items() if k != key]
+        out = transform_ics(
+            text, FILTER_SUMMARY_PREFIXES, ALARM_MINUTES_BEFORE, HMS_ADDRESS,
+            f"HMS Stundenplan {track['label']}", drop_keywords=others,
         )
-        sys.exit(1)
+        n = out.count("BEGIN:VEVENT")
+        if n < 1:
+            print(f"Track {track['label']}: 0 Termine uebrig - breche ab.", file=sys.stderr)
+            sys.exit(1)
+        outputs[TRACK_FILE_PATTERN.format(key=key)] = out
 
-    with open(OUTPUT_FILE, "w", encoding="utf-8", newline="") as f:
-        f.write(transformed)
-
-    with open(PERSONAL_OUTPUT_FILE, "w", encoding="utf-8", newline="") as f:
-        f.write(personal_transformed)
-
-    print(
-        f"OK: {OUTPUT_FILE} aktualisiert ({remaining_events} Termine, {len(transformed)} Zeichen, "
-        f"gefiltert nach {FILTER_SUMMARY_PREFIXES}, Alarm {ALARM_MINUTES_BEFORE} Min. vorher)."
-    )
-    print(
-        f"OK: {PERSONAL_OUTPUT_FILE} aktualisiert ({personal_remaining_events} Termine, "
-        f"zusaetzlich auf Electives {PERSONAL_ELECTIVE_KEEP} gefiltert)."
-    )
+    for name, content_out in outputs.items():
+        with open(name, "w", encoding="utf-8", newline="") as f:
+            f.write(content_out)
+        print(f"OK: {name} aktualisiert ({content_out.count('BEGIN:VEVENT')} Termine).")
 
 
 if __name__ == "__main__":
