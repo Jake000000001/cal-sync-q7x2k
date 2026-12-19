@@ -4,10 +4,10 @@ X-WR-TIMEZONE:Europe/Berlin
 PRODID:-//www.sked.de//EN
 X-SKED-VERSION-TERMINSYNC:3.0
 X-SKED-CODIERUNG:UTF-8 ohne BOM
-X-SKED-SYNC-DTSTART:20261005T000000
-X-SKED-SYNC-DTEND:20270104T000000
+X-SKED-SYNC-DTSTART:20270104T000000
+X-SKED-SYNC-DTEND:20270329T000000
 X-SKED-LIZENZNEHMER:40
-X-SKED-RESSOURCE:2217
+X-SKED-RESSOURCE:2269
 X-PUBLISHED-TTL:PT10M
 REFRESH-INTERVAL;VALUE=DURATION:PT10M
 VERSION:2.0
@@ -29,15 +29,15 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
+DTSTAMP:20261218T081502Z
 TRANSP:OPAQUE
 SEQUENCE:0
-UID:sked.de36795
-SUMMARY:Welcome Back! (Raum 205)
+UID:sked.de36842
+SUMMARY:Praxisprojekt 2 M17 (Raum 205) – KickOffs PP II
 LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Welcome Back!\nUhrzeit: 14:00 - 15:00 Uhr\nDozent: -\nRaum: 205\nArt: Vorlesung\nAnmerkung: -
-DTSTART;TZID=Europe/Berlin:20261006T140000
-DTEND;TZID=Europe/Berlin:20261006T150000
+DESCRIPTION:Veranstaltung: Praxisprojekt 2 M17\nUhrzeit: 9:30 - 18:30 Uhr\nDozent: Ulrike Meier\nRaum: 205\nArt: Vorlesung\nAnmerkung: KickOffs PP II
+DTSTART;TZID=Europe/Berlin:20270106T093000
+DTEND;TZID=Europe/Berlin:20270106T183000
 PRIORITY:5
 CLASS:PUBLIC
 CATEGORIES:sked.de
@@ -48,15 +48,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
+DTSTAMP:20261218T081502Z
 TRANSP:OPAQUE
 SEQUENCE:0
-UID:sked.de36787
-SUMMARY:Gastgespräch: Julia Uffeln\, MM25 (Raum 205)
+UID:sked.de36666
+SUMMARY:Praxisprojekt 2 M17 (Raum 205) – KickOffs
 LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Julia Uffeln\, MM25\nUhrzeit: 15:00 - 16:00 Uhr\nDozent: Prof. Dr. Armin Rott\nRaum: 205\nArt: Gastgespräch\nAnmerkung: -
-DTSTART;TZID=Europe/Berlin:20261006T150000
-DTEND;TZID=Europe/Berlin:20261006T160000
+DESCRIPTION:Veranstaltung: Praxisprojekt 2 M17\nUhrzeit: 9:30 - 18:30 Uhr\nDozent: Ulrike Meier\nRaum: 205\nArt: Vorlesung\nAnmerkung: KickOffs
+DTSTART;TZID=Europe/Berlin:20270107T093000
+DTEND;TZID=Europe/Berlin:20270107T183000
 PRIORITY:5
 CLASS:PUBLIC
 CATEGORIES:sked.de
@@ -67,15 +67,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
+DTSTAMP:20261218T081502Z
 TRANSP:OPAQUE
 SEQUENCE:0
-UID:sked.de36786
-SUMMARY:Networking DMM27 und DMM28 (Raum 210)
+UID:sked.de36667
+SUMMARY:Praxisprojekt 2 M17 (Raum 205) – KickOffs
 LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Networking DMM27 und DMM28\nUhrzeit: 16:00 - 17:30 Uhr\nDozent: Prof. Dr. Armin Rott\nRaum: 210\nArt: Vorlesung\nAnmerkung: -
-DTSTART;TZID=Europe/Berlin:20261006T160000
-DTEND;TZID=Europe/Berlin:20261006T173000
+DESCRIPTION:Veranstaltung: Praxisprojekt 2 M17\nUhrzeit: 9:30 - 18:30 Uhr\nDozent: Ulrike Meier\nRaum: 205\nArt: Vorlesung\nAnmerkung: KickOffs
+DTSTART;TZID=Europe/Berlin:20270111T093000
+DTEND;TZID=Europe/Berlin:20270111T183000
 PRIORITY:5
 CLASS:PUBLIC
 CATEGORIES:sked.de
@@ -86,15 +86,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
+DTSTAMP:20261218T081502Z
 TRANSP:OPAQUE
 SEQUENCE:0
-UID:sked.de36611
-SUMMARY:Praxisprojekt 1 M14 (Raum 211/215) – KickOffs
+UID:sked.de36668
+SUMMARY:Praxisprojekt 2 M17 (Raum 205) – KickOffs
 LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Praxisprojekt 1 M14\nUhrzeit: 11:00 - 18:00 Uhr\nDozent: Ulrike Meier\nRaum: 211/215\nArt: Vorlesung\nAnmerkung: KickOffs
-DTSTART;TZID=Europe/Berlin:20261008T110000
-DTEND;TZID=Europe/Berlin:20261008T180000
+DESCRIPTION:Veranstaltung: Praxisprojekt 2 M17\nUhrzeit: 9:30 - 18:30 Uhr\nDozent: Ulrike Meier\nRaum: 205\nArt: Vorlesung\nAnmerkung: KickOffs
+DTSTART;TZID=Europe/Berlin:20270112T093000
+DTEND;TZID=Europe/Berlin:20270112T183000
 PRIORITY:5
 CLASS:PUBLIC
 CATEGORIES:sked.de
@@ -105,15 +105,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
+DTSTAMP:20261218T081502Z
 TRANSP:OPAQUE
 SEQUENCE:0
-UID:sked.de36798
-SUMMARY:Digitale Medienproduktion II\, M13: DM II Medien- und Internet-Technik (Raum 205) – ausgefallen wg. Krankheit
+UID:sked.de36913
+SUMMARY:Start-up & Business Development I\, M18 PB1 (Raum 205)
 LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Digitale Medienproduktion II\, M13: DM II Medien- und Internet-Technik\nUhrzeit: 16:00 - 18:30 Uhr\nDozent: Isabel Lerch\nRaum: 205\nArt: Vorlesung\nAnmerkung: ausgefallen wg. Krankheit
-DTSTART;TZID=Europe/Berlin:20261013T160000
-DTEND;TZID=Europe/Berlin:20261013T183000
+DESCRIPTION:Veranstaltung: Start-up & Business Development I\, M18 PB1\nUhrzeit: 14:00 - 18:00 Uhr\nDozent: Nils Grannemann\, Prof. Dr. Ebbo Tücking\nRaum: 205\nArt: Vorlesung\nAnmerkung: -
+DTSTART;TZID=Europe/Berlin:20270113T140000
+DTEND;TZID=Europe/Berlin:20270113T180000
 PRIORITY:5
 CLASS:PUBLIC
 CATEGORIES:sked.de
@@ -124,15 +124,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
+DTSTAMP:20261218T081502Z
 TRANSP:OPAQUE
 SEQUENCE:0
-UID:sked.de36799
-SUMMARY:Digitale Medienproduktion II\, M13: DM II Medien- und Internet-Technik (Raum 211/215)
+UID:sked.de36871
+SUMMARY:Gastgespräche: Nils von der Kall\, Ceo Zeit (Raum 205)
 LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Digitale Medienproduktion II\, M13: DM II Medien- und Internet-Technik\nUhrzeit: 17:45 - 19:30 Uhr\nDozent: Isabel Lerch\nRaum: 211/215\nArt: Vorlesung\nAnmerkung: -
-DTSTART;TZID=Europe/Berlin:20261015T174500
-DTEND;TZID=Europe/Berlin:20261015T193000
+DESCRIPTION:Veranstaltung: Nils von der Kall\, Ceo Zeit\nUhrzeit: 16:00 - 18:00 Uhr\nDozent: Andreas Wrede\nRaum: 205\nArt: Gastgespräche\nAnmerkung: -
+DTSTART;TZID=Europe/Berlin:20270114T160000
+DTEND;TZID=Europe/Berlin:20270114T180000
 PRIORITY:5
 CLASS:PUBLIC
 CATEGORIES:sked.de
@@ -143,15 +143,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
+DTSTAMP:20261218T081502Z
 TRANSP:OPAQUE
 SEQUENCE:0
-UID:sked.de36538
-SUMMARY:Elective: Ai and Corporate Culture (Raum 205)
+UID:sked.de36906
+SUMMARY:Social Media & Online-Marketing I\, M18 PB1 (Raum 205) – KickOff
 LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Ai and Corporate Culture\nUhrzeit: 9:30 - 19:00 Uhr\nDozent: Olle Zachrison\nRaum: 205\nArt: Elective\nAnmerkung: -
-DTSTART;TZID=Europe/Berlin:20261016T093000
-DTEND;TZID=Europe/Berlin:20261016T190000
+DESCRIPTION:Veranstaltung: Social Media & Online-Marketing I\, M18 PB1\nUhrzeit: 10:00 - 13:00 Uhr\nDozent: Laura-Jane Freutel\, Prof. Dr. Jens Müller\nRaum: 205\nArt: Vorlesung\nAnmerkung: KickOff
+DTSTART;TZID=Europe/Berlin:20270121T100000
+DTEND;TZID=Europe/Berlin:20270121T130000
 PRIORITY:5
 CLASS:PUBLIC
 CATEGORIES:sked.de
@@ -162,15 +162,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
+DTSTAMP:20261218T081502Z
 TRANSP:OPAQUE
 SEQUENCE:0
-UID:sked.de36539
-SUMMARY:Elective: Ai and Corporate Culture (Raum 205)
+UID:sked.de36877
+SUMMARY:Data & Business Analytics I\, M18 PB1 (Raum 205) – Intro & Abomarketing
 LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Ai and Corporate Culture\nUhrzeit: 9:30 - 19:00 Uhr\nDozent: Olle Zachrison\nRaum: 205\nArt: Elective\nAnmerkung: -
-DTSTART;TZID=Europe/Berlin:20261017T093000
-DTEND;TZID=Europe/Berlin:20261017T190000
+DESCRIPTION:Veranstaltung: Data & Business Analytics I\, M18 PB1\nUhrzeit: 10:00 - 12:30 Uhr\nDozent: Björn Sjut\nRaum: 205\nArt: Vorlesung\nAnmerkung: Intro & Abomarketing
+DTSTART;TZID=Europe/Berlin:20270126T100000
+DTEND;TZID=Europe/Berlin:20270126T123000
 PRIORITY:5
 CLASS:PUBLIC
 CATEGORIES:sked.de
@@ -181,15 +181,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
+DTSTAMP:20261218T081502Z
 TRANSP:OPAQUE
 SEQUENCE:0
-UID:sked.de36510
-SUMMARY:Elective: Elective: Digitales Produktmanagement (2 ECTS) (Raum 205)
+UID:sked.de36812
+SUMMARY:Wiederholungsklausur: Investition & Finanzierung\, M9 IF (Raum 205)
 LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Elective: Digitales Produktmanagement (2 ECTS)\nUhrzeit: 9:30 - 19:00 Uhr\nDozent: Gerhard Kuehne\, Felix Rosburg\nRaum: 205\nArt: Elective\nAnmerkung: -
-DTSTART;TZID=Europe/Berlin:20261019T093000
-DTEND;TZID=Europe/Berlin:20261019T190000
+DESCRIPTION:Veranstaltung: Investition & Finanzierung\, M9 IF\nUhrzeit: 10:30 - 12:10 Uhr\nDozent: WIEDERHOLUNGSKLAUSUR\nRaum: 205\nArt: Wiederholungsklausur\nAnmerkung: -
+DTSTART;TZID=Europe/Berlin:20270127T103000
+DTEND;TZID=Europe/Berlin:20270127T121000
 PRIORITY:5
 CLASS:PUBLIC
 CATEGORIES:sked.de
@@ -200,15 +200,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
+DTSTAMP:20261218T081502Z
 TRANSP:OPAQUE
 SEQUENCE:0
-UID:sked.de36511
-SUMMARY:Elective: Elective: Digitales Produktmanagement (2 ECTS) (Raum 205)
+UID:sked.de36897
+SUMMARY:Controlling\, M16\, wBWL (Raum 205)
 LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Elective: Digitales Produktmanagement (2 ECTS)\nUhrzeit: 9:30 - 19:00 Uhr\nDozent: Gerhard Kuehne\, Felix Rosburg\nRaum: 205\nArt: Elective\nAnmerkung: -
-DTSTART;TZID=Europe/Berlin:20261020T093000
-DTEND;TZID=Europe/Berlin:20261020T190000
+DESCRIPTION:Veranstaltung: Controlling\, M16\, wBWL\nUhrzeit: 14:30 - 18:30 Uhr\nDozent: Sebastian Künkele\nRaum: 205\nArt: Vorlesung\nAnmerkung: -
+DTSTART;TZID=Europe/Berlin:20270127T143000
+DTEND;TZID=Europe/Berlin:20270127T183000
 PRIORITY:5
 CLASS:PUBLIC
 CATEGORIES:sked.de
@@ -219,15 +219,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
+DTSTAMP:20261218T081502Z
 TRANSP:OPAQUE
 SEQUENCE:0
-UID:sked.de36705
-SUMMARY:Digitale Medienproduktion II\, M13 DM II: Web- und App-Development (Raum 205) – ausgefallen wegen Demo-Blockade
+UID:sked.de36898
+SUMMARY:Controlling\, M16\, wBWL (Raum 205)
 LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Digitale Medienproduktion II\, M13 DM II: Web- und App-Development\nUhrzeit: 9:30 - 18:30 Uhr\nDozent: Helena Lingor\nRaum: 205\nArt: Vorlesung\nAnmerkung: ausgefallen wegen Demo-Blockade
-DTSTART;TZID=Europe/Berlin:20261028T093000
-DTEND;TZID=Europe/Berlin:20261028T183000
+DESCRIPTION:Veranstaltung: Controlling\, M16\, wBWL\nUhrzeit: 9:00 - 16:30 Uhr\nDozent: Sebastian Künkele\nRaum: 205\nArt: Vorlesung\nAnmerkung: -
+DTSTART;TZID=Europe/Berlin:20270128T090000
+DTEND;TZID=Europe/Berlin:20270128T163000
 PRIORITY:5
 CLASS:PUBLIC
 CATEGORIES:sked.de
@@ -238,15 +238,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
+DTSTAMP:20261218T081502Z
 TRANSP:OPAQUE
 SEQUENCE:0
-UID:sked.de36706
-SUMMARY:Digitale Medienproduktion II\, M13 DM II: Web- und App-Development (Raum 205)
+UID:sked.de36907
+SUMMARY:Social Media & Online-Marketing I\, M18 PB1 (Raum 205)
 LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Digitale Medienproduktion II\, M13 DM II: Web- und App-Development\nUhrzeit: 9:30 - 18:30 Uhr\nDozent: Helena Lingor\nRaum: 205\nArt: Vorlesung\nAnmerkung: -
-DTSTART;TZID=Europe/Berlin:20261029T093000
-DTEND;TZID=Europe/Berlin:20261029T183000
+DESCRIPTION:Veranstaltung: Social Media & Online-Marketing I\, M18 PB1\nUhrzeit: 9:30 - 16:30 Uhr\nDozent: Laura-Jane Freutel\nRaum: 205\nArt: Vorlesung\nAnmerkung: -
+DTSTART;TZID=Europe/Berlin:20270201T093000
+DTEND;TZID=Europe/Berlin:20270201T163000
 PRIORITY:5
 CLASS:PUBLIC
 CATEGORIES:sked.de
@@ -257,15 +257,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
+DTSTAMP:20261218T081502Z
 TRANSP:OPAQUE
 SEQUENCE:0
-UID:sked.de36500
-SUMMARY:Elective: Elective: Innovationsmanagement (3 ECTS) (Raum 205)
+UID:sked.de36612
+SUMMARY:Steuern\, M16\, wBWL (Raum 205)
 LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Elective: Innovationsmanagement (3 ECTS)\nUhrzeit: 9:00 - 19:00 Uhr\nDozent: Prof. Dr. Henriette Heidbrink\nRaum: 205\nArt: Elective\nAnmerkung: -
-DTSTART;TZID=Europe/Berlin:20261102T090000
-DTEND;TZID=Europe/Berlin:20261102T190000
+DESCRIPTION:Veranstaltung: Steuern\, M16\, wBWL\nUhrzeit: 9:30 - 18:30 Uhr\nDozent: Prof. Dr. Karsten Hoffmann\nRaum: 205\nArt: Vorlesung\nAnmerkung: -
+DTSTART;TZID=Europe/Berlin:20270202T093000
+DTEND;TZID=Europe/Berlin:20270202T183000
 PRIORITY:5
 CLASS:PUBLIC
 CATEGORIES:sked.de
@@ -276,15 +276,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
+DTSTAMP:20261218T081502Z
 TRANSP:OPAQUE
 SEQUENCE:0
-UID:sked.de36501
-SUMMARY:Elective: Elective: Innovationsmanagement (3 ECTS) (Raum 205)
+UID:sked.de36613
+SUMMARY:Steuern\, M16\, wBWL (Raum 205)
 LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Elective: Innovationsmanagement (3 ECTS)\nUhrzeit: 8:00 - 16:30 Uhr\nDozent: Prof. Dr. Henriette Heidbrink\nRaum: 205\nArt: Elective\nAnmerkung: -
-DTSTART;TZID=Europe/Berlin:20261103T080000
-DTEND;TZID=Europe/Berlin:20261103T163000
+DESCRIPTION:Veranstaltung: Steuern\, M16\, wBWL\nUhrzeit: 9:30 - 18:30 Uhr\nDozent: Prof. Dr. Karsten Hoffmann\nRaum: 205\nArt: Vorlesung\nAnmerkung: -
+DTSTART;TZID=Europe/Berlin:20270203T093000
+DTEND;TZID=Europe/Berlin:20270203T183000
 PRIORITY:5
 CLASS:PUBLIC
 CATEGORIES:sked.de
@@ -295,15 +295,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
+DTSTAMP:20261218T081502Z
 TRANSP:OPAQUE
 SEQUENCE:0
-UID:sked.de36821
-SUMMARY:Praxisprojekt 1 M14 (Raum 205) – Check-Ups
+UID:sked.de36614
+SUMMARY:Unternehmensbewertung\, M16\, wBWL (Raum 205)
 LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Praxisprojekt 1 M14\nUhrzeit: 11:00 - 16:00 Uhr\nDozent: Ulrike Meier\nRaum: 205\nArt: Vorlesung\nAnmerkung: Check-Ups\n• Amal News: 11:00–12:00 Uhr\n• Studio Hamburg: 12:15–13:15 Uhr\n• Mittagspause: 13:15–14:00 Uhr\n• Google: 14:15–15:15 Uhr\n• MIZ: ab 15.45 Uhr
-DTSTART;TZID=Europe/Berlin:20261104T110000
-DTEND;TZID=Europe/Berlin:20261104T160000
+DESCRIPTION:Veranstaltung: Unternehmensbewertung\, M16\, wBWL\nUhrzeit: 9:30 - 18:30 Uhr\nDozent: Prof. Dr. Karsten Hoffmann\nRaum: 205\nArt: Vorlesung\nAnmerkung: -
+DTSTART;TZID=Europe/Berlin:20270204T093000
+DTEND;TZID=Europe/Berlin:20270204T183000
 PRIORITY:5
 CLASS:PUBLIC
 CATEGORIES:sked.de
@@ -314,15 +314,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
+DTSTAMP:20261218T081502Z
 TRANSP:OPAQUE
 SEQUENCE:0
-UID:sked.de36843
-SUMMARY:Career Talk: Alice Wrede (Raum 205)
+UID:sked.de36878
+SUMMARY:Data & Business Analytics I\, M18 PB1 (Raum FrontRow Office) – E-Commerce & Amazon KPIs
 LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Alice Wrede\nUhrzeit: 16:00 - 17:30 Uhr\nDozent: Andreas Wrede\nRaum: 205\nArt: Career Talk\nAnmerkung: -
-DTSTART;TZID=Europe/Berlin:20261104T160000
-DTEND;TZID=Europe/Berlin:20261104T173000
+DESCRIPTION:Veranstaltung: Data & Business Analytics I\, M18 PB1\nUhrzeit: 10:00 - 13:30 Uhr\nDozent: Thilo Schröder\nRaum: FrontRow Office\nArt: Vorlesung\nAnmerkung: E-Commerce & Amazon KPIs
+DTSTART;TZID=Europe/Berlin:20270209T100000
+DTEND;TZID=Europe/Berlin:20270209T133000
 PRIORITY:5
 CLASS:PUBLIC
 CATEGORIES:sked.de
@@ -333,15 +333,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
+DTSTAMP:20261218T081502Z
 TRANSP:OPAQUE
 SEQUENCE:0
-UID:sked.de36806
-SUMMARY:Digitale Medienproduktion II\, M13: DM II Medien- und Internet-Technik (Raum 205)
-LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Digitale Medienproduktion II\, M13: DM II Medien- und Internet-Technik\nUhrzeit: 17:45 - 19:15 Uhr\nDozent: Isabel Lerch\nRaum: 205\nArt: Vorlesung\nAnmerkung: -
-DTSTART;TZID=Europe/Berlin:20261105T174500
-DTEND;TZID=Europe/Berlin:20261105T191500
+UID:sked.de36912
+SUMMARY:Reserviert: für BfS
+LOCATION:extern
+DESCRIPTION:Veranstaltung: für BfS\nUhrzeit: 14:30 - 17:30 Uhr\nDozent: -\nRaum: extern\nArt: Reserviert\nAnmerkung: -
+DTSTART;TZID=Europe/Berlin:20270209T143000
+DTEND;TZID=Europe/Berlin:20270209T173000
 PRIORITY:5
 CLASS:PUBLIC
 CATEGORIES:sked.de
@@ -352,15 +352,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
+DTSTAMP:20261218T081502Z
 TRANSP:OPAQUE
 SEQUENCE:0
-UID:sked.de36492
-SUMMARY:Elective: Elective: Konsumentenverhalten (3 ECTS) (Raum D22)
+UID:sked.de36908
+SUMMARY:Social Media & Online-Marketing I\, M18 PB1 (Raum 205)
 LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Elective: Konsumentenverhalten (3 ECTS)\nUhrzeit: 9:30 - 19:00 Uhr\nDozent: Prof. Dr. Kristina Klein\nRaum: D22\nArt: Elective\nAnmerkung: -
-DTSTART;TZID=Europe/Berlin:20261106T093000
-DTEND;TZID=Europe/Berlin:20261106T190000
+DESCRIPTION:Veranstaltung: Social Media & Online-Marketing I\, M18 PB1\nUhrzeit: 9:30 - 13:30 Uhr\nDozent: Laura-Jane Freutel\nRaum: 205\nArt: Vorlesung\nAnmerkung: -
+DTSTART;TZID=Europe/Berlin:20270210T093000
+DTEND;TZID=Europe/Berlin:20270210T133000
 PRIORITY:5
 CLASS:PUBLIC
 CATEGORIES:sked.de
@@ -371,15 +371,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
+DTSTAMP:20261218T081502Z
 TRANSP:OPAQUE
 SEQUENCE:0
-UID:sked.de36521
-SUMMARY:Elective: Elective: Music Industry Economics (3 ECTS) (Raum 205)
+UID:sked.de36901
+SUMMARY:Kickoff Master-Themen (Raum 205)
 LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Elective: Music Industry Economics (3 ECTS)\nUhrzeit: 9:30 - 19:00 Uhr\nDozent: Dr. Leonard Rackowitz\nRaum: 205\nArt: Elective\nAnmerkung: -
-DTSTART;TZID=Europe/Berlin:20261106T093000
-DTEND;TZID=Europe/Berlin:20261106T190000
+DESCRIPTION:Veranstaltung: Kickoff Master-Themen\nUhrzeit: 14:00 - 15:30 Uhr\nDozent: Anna Meyring\, Dr. Christian Wellbrock\nRaum: 205\nArt: Vorlesung\nAnmerkung: -
+DTSTART;TZID=Europe/Berlin:20270210T140000
+DTEND;TZID=Europe/Berlin:20270210T153000
 PRIORITY:5
 CLASS:PUBLIC
 CATEGORIES:sked.de
@@ -390,15 +390,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
+DTSTAMP:20261218T081502Z
 TRANSP:OPAQUE
 SEQUENCE:0
-UID:sked.de36493
-SUMMARY:Elective: Elective: Konsumentenverhalten (3 ECTS) (Raum D22)
+UID:sked.de36887
+SUMMARY:Praxisprojekt 2 M17 (Raum 211/215) – Check In 1
 LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Elective: Konsumentenverhalten (3 ECTS)\nUhrzeit: 9:30 - 19:00 Uhr\nDozent: Prof. Dr. Kristina Klein\nRaum: D22\nArt: Elective\nAnmerkung: -
-DTSTART;TZID=Europe/Berlin:20261107T093000
-DTEND;TZID=Europe/Berlin:20261107T190000
+DESCRIPTION:Veranstaltung: Praxisprojekt 2 M17\nUhrzeit: 9:30 - 17:00 Uhr\nDozent: Ulrike Meier\nRaum: 211/215\nArt: Vorlesung\nAnmerkung: Check In 1
+DTSTART;TZID=Europe/Berlin:20270211T093000
+DTEND;TZID=Europe/Berlin:20270211T170000
 PRIORITY:5
 CLASS:PUBLIC
 CATEGORIES:sked.de
@@ -409,15 +409,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
+DTSTAMP:20261218T081502Z
 TRANSP:OPAQUE
 SEQUENCE:0
-UID:sked.de36522
-SUMMARY:Elective: Elective: Music Industry Economics (3 ECTS) (Raum 205)
+UID:sked.de36899
+SUMMARY:Controlling\, M16\, wBWL (Raum 205)
 LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Elective: Music Industry Economics (3 ECTS)\nUhrzeit: 9:30 - 19:00 Uhr\nDozent: Dr. Leonard Rackowitz\nRaum: 205\nArt: Elective\nAnmerkung: -
-DTSTART;TZID=Europe/Berlin:20261107T093000
-DTEND;TZID=Europe/Berlin:20261107T190000
+DESCRIPTION:Veranstaltung: Controlling\, M16\, wBWL\nUhrzeit: 13:30 - 18:30 Uhr\nDozent: Sebastian Künkele\nRaum: 205\nArt: Vorlesung\nAnmerkung: -
+DTSTART;TZID=Europe/Berlin:20270215T133000
+DTEND;TZID=Europe/Berlin:20270215T183000
 PRIORITY:5
 CLASS:PUBLIC
 CATEGORIES:sked.de
@@ -428,15 +428,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
+DTSTAMP:20261218T081502Z
 TRANSP:OPAQUE
 SEQUENCE:0
-UID:sked.de36800
-SUMMARY:Digitale Medienproduktion II\, M13: DM II Medien- und Internet-Technik (Raum 205)
+UID:sked.de36879
+SUMMARY:Data & Business Analytics I\, M18 PB1 (Raum 211/215) – Media Publishing & SaaS
 LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Digitale Medienproduktion II\, M13: DM II Medien- und Internet-Technik\nUhrzeit: 12:00 - 14:00 Uhr\nDozent: Isabel Lerch\nRaum: 205\nArt: Vorlesung\nAnmerkung: -
-DTSTART;TZID=Europe/Berlin:20261109T120000
-DTEND;TZID=Europe/Berlin:20261109T140000
+DESCRIPTION:Veranstaltung: Data & Business Analytics I\, M18 PB1\nUhrzeit: 10:00 - 13:30 Uhr\nDozent: Björn Sjut\nRaum: 211/215\nArt: Vorlesung\nAnmerkung: Media Publishing & SaaS
+DTSTART;TZID=Europe/Berlin:20270216T100000
+DTEND;TZID=Europe/Berlin:20270216T133000
 PRIORITY:5
 CLASS:PUBLIC
 CATEGORIES:sked.de
@@ -447,15 +447,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
+DTSTAMP:20261218T081502Z
 TRANSP:OPAQUE
 SEQUENCE:0
-UID:sked.de36802
-SUMMARY:Digitale Medienproduktion II\, M13: DM II Medien- und Internet-Technik (Raum 205)
-LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Digitale Medienproduktion II\, M13: DM II Medien- und Internet-Technik\nUhrzeit: 12:15 - 14:00 Uhr\nDozent: Isabel Lerch\nRaum: 205\nArt: Vorlesung\nAnmerkung: -
-DTSTART;TZID=Europe/Berlin:20261116T121500
-DTEND;TZID=Europe/Berlin:20261116T140000
+UID:sked.de36911
+SUMMARY:Reserviert: für BfS
+LOCATION:extern
+DESCRIPTION:Veranstaltung: für BfS\nUhrzeit: 14:30 - 17:30 Uhr\nDozent: -\nRaum: extern\nArt: Reserviert\nAnmerkung: -
+DTSTART;TZID=Europe/Berlin:20270216T143000
+DTEND;TZID=Europe/Berlin:20270216T173000
 PRIORITY:5
 CLASS:PUBLIC
 CATEGORIES:sked.de
@@ -466,15 +466,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
+DTSTAMP:20261218T081502Z
 TRANSP:OPAQUE
 SEQUENCE:0
-UID:sked.de36870
-SUMMARY:Gastgespräche: Florentine Joop (Raum 205)
+UID:sked.de36909
+SUMMARY:Social Media & Online-Marketing I\, M18 PB1 (Raum 205)
 LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Florentine Joop\nUhrzeit: 16:00 - 18:00 Uhr\nDozent: Andreas Wrede\nRaum: 205\nArt: Gastgespräche\nAnmerkung: -
-DTSTART;TZID=Europe/Berlin:20261117T160000
-DTEND;TZID=Europe/Berlin:20261117T180000
+DESCRIPTION:Veranstaltung: Social Media & Online-Marketing I\, M18 PB1\nUhrzeit: 9:30 - 16:30 Uhr\nDozent: Laura-Jane Freutel\, Prof. Dr. Jens Müller\nRaum: 205\nArt: Vorlesung\nAnmerkung: -
+DTSTART;TZID=Europe/Berlin:20270218T093000
+DTEND;TZID=Europe/Berlin:20270218T163000
 PRIORITY:5
 CLASS:PUBLIC
 CATEGORIES:sked.de
@@ -485,15 +485,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
+DTSTAMP:20261218T081502Z
 TRANSP:OPAQUE
 SEQUENCE:0
-UID:sked.de36807
-SUMMARY:Digitale Medienproduktion II\, M13: DM II Medien- und Internet-Technik (Raum 205)
+UID:sked.de36880
+SUMMARY:Data & Business Analytics I\, M18 PB1 (Raum 205) – Advertising & Media KPIs + Web Analyse Quellsysteme
 LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Digitale Medienproduktion II\, M13: DM II Medien- und Internet-Technik\nUhrzeit: 17:45 - 19:15 Uhr\nDozent: Isabel Lerch\nRaum: 205\nArt: Vorlesung\nAnmerkung: -
-DTSTART;TZID=Europe/Berlin:20261119T174500
-DTEND;TZID=Europe/Berlin:20261119T191500
+DESCRIPTION:Veranstaltung: Data & Business Analytics I\, M18 PB1\nUhrzeit: 10:00 - 13:30 Uhr\nDozent: Thilo Schröder\nRaum: 205\nArt: Vorlesung\nAnmerkung: Advertising & Media KPIs + Web Analyse Quellsysteme
+DTSTART;TZID=Europe/Berlin:20270223T100000
+DTEND;TZID=Europe/Berlin:20270223T133000
 PRIORITY:5
 CLASS:PUBLIC
 CATEGORIES:sked.de
@@ -504,15 +504,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
+DTSTAMP:20261218T081502Z
 TRANSP:OPAQUE
 SEQUENCE:0
-UID:sked.de36866
-SUMMARY:Digitale Medienproduktion II\, M13: DM II Medien- und Internet-Technik (Raum 205)
+UID:sked.de36883
+SUMMARY:Digitale Medienproduktion II\, M13 DM II: Web- und App-Development (Raum 205) – Nachholtermin aus Term 5
 LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Digitale Medienproduktion II\, M13: DM II Medien- und Internet-Technik\nUhrzeit: 15:00 - 17:30 Uhr\nDozent: Isabel Lerch\nRaum: 205\nArt: Vorlesung\nAnmerkung: -
-DTSTART;TZID=Europe/Berlin:20261123T150000
-DTEND;TZID=Europe/Berlin:20261123T173000
+DESCRIPTION:Veranstaltung: Digitale Medienproduktion II\, M13 DM II: Web- und App-Development\nUhrzeit: 9:30 - 18:30 Uhr\nDozent: Helena Lingor\nRaum: 205\nArt: Vorlesung\nAnmerkung: Nachholtermin aus Term 5
+DTSTART;TZID=Europe/Berlin:20270225T093000
+DTEND;TZID=Europe/Berlin:20270225T183000
 PRIORITY:5
 CLASS:PUBLIC
 CATEGORIES:sked.de
@@ -523,15 +523,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
+DTSTAMP:20261218T081502Z
 TRANSP:OPAQUE
 SEQUENCE:0
-UID:sked.de36867
-SUMMARY:Digitale Medienproduktion II\, M13: DM II Medien- und Internet-Technik (Raum 205)
+UID:sked.de36882
+SUMMARY:Data & Business Analytics I\, M18 PB1 (Raum 205) – Social Media KPIs & DWH Analytics
 LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Digitale Medienproduktion II\, M13: DM II Medien- und Internet-Technik\nUhrzeit: 15:30 - 18:00 Uhr\nDozent: Isabel Lerch\nRaum: 205\nArt: Vorlesung\nAnmerkung: -
-DTSTART;TZID=Europe/Berlin:20261124T153000
-DTEND;TZID=Europe/Berlin:20261124T180000
+DESCRIPTION:Veranstaltung: Data & Business Analytics I\, M18 PB1\nUhrzeit: 10:00 - 13:30 Uhr\nDozent: Thilo Schröder\nRaum: 205\nArt: Vorlesung\nAnmerkung: Social Media KPIs & DWH Analytics
+DTSTART;TZID=Europe/Berlin:20270302T100000
+DTEND;TZID=Europe/Berlin:20270302T133000
 PRIORITY:5
 CLASS:PUBLIC
 CATEGORIES:sked.de
@@ -542,15 +542,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
+DTSTAMP:20261218T081502Z
 TRANSP:OPAQUE
 SEQUENCE:0
-UID:sked.de36868
-SUMMARY:Digitale Medienproduktion II\, M13: DM II Medien- und Internet-Technik (Raum 205)
+UID:sked.de36910
+SUMMARY:Social Media & Online-Marketing I\, M18 PB1 (Raum 205)
 LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Digitale Medienproduktion II\, M13: DM II Medien- und Internet-Technik\nUhrzeit: 16:00 - 18:30 Uhr\nDozent: Isabel Lerch\nRaum: 205\nArt: Vorlesung\nAnmerkung: -
-DTSTART;TZID=Europe/Berlin:20261201T160000
-DTEND;TZID=Europe/Berlin:20261201T183000
+DESCRIPTION:Veranstaltung: Social Media & Online-Marketing I\, M18 PB1\nUhrzeit: 10:00 - 14:00 Uhr\nDozent: Laura-Jane Freutel\, Prof. Dr. Jens Müller\nRaum: 205\nArt: Vorlesung\nAnmerkung: -
+DTSTART;TZID=Europe/Berlin:20270304T100000
+DTEND;TZID=Europe/Berlin:20270304T140000
 PRIORITY:5
 CLASS:PUBLIC
 CATEGORIES:sked.de
@@ -561,15 +561,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
+DTSTAMP:20261218T081502Z
 TRANSP:OPAQUE
 SEQUENCE:0
-UID:sked.de36875
-SUMMARY:Career Talk: Pulse Advertising\, CEO: Chris Kastenholz (Raum 210)
+UID:sked.de36888
+SUMMARY:Praxisprojekt 2 M17 (Raum 211/215) – Check In 2
 LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Pulse Advertising\, CEO: Chris Kastenholz\nUhrzeit: 16:00 - 18:00 Uhr\nDozent: Andreas Wrede\nRaum: 210\nArt: Career Talk\nAnmerkung: -
-DTSTART;TZID=Europe/Berlin:20261203T160000
-DTEND;TZID=Europe/Berlin:20261203T180000
+DESCRIPTION:Veranstaltung: Praxisprojekt 2 M17\nUhrzeit: 9:30 - 17:00 Uhr\nDozent: Ulrike Meier\nRaum: 211/215\nArt: Vorlesung\nAnmerkung: Check In 2
+DTSTART;TZID=Europe/Berlin:20270315T093000
+DTEND;TZID=Europe/Berlin:20270315T170000
 PRIORITY:5
 CLASS:PUBLIC
 CATEGORIES:sked.de
@@ -580,15 +580,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
+DTSTAMP:20261218T081502Z
 TRANSP:OPAQUE
 SEQUENCE:0
-UID:sked.de36597
-SUMMARY:Elective: Elective: Podcast Management (Raum D22)
+UID:sked.de36607
+SUMMARY:Klausur: Wiederholungsklausuren (Raum 205)
 LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Elective: Podcast Management\nUhrzeit: 9:30 - 19:00 Uhr\nDozent: Khesrau Behroz\nRaum: D22\nArt: Elective\nAnmerkung: -
-DTSTART;TZID=Europe/Berlin:20261204T093000
-DTEND;TZID=Europe/Berlin:20261204T190000
+DESCRIPTION:Veranstaltung: Wiederholungsklausuren\nUhrzeit: 10:30 - 12:10 Uhr\nDozent: WIEDERHOLUNGSKLAUSUR\nRaum: 205\nArt: Klausur\nAnmerkung: -
+DTSTART;TZID=Europe/Berlin:20270317T103000
+DTEND;TZID=Europe/Berlin:20270317T121000
 PRIORITY:5
 CLASS:PUBLIC
 CATEGORIES:sked.de
@@ -599,15 +599,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
+DTSTAMP:20261218T081502Z
 TRANSP:OPAQUE
 SEQUENCE:0
-UID:sked.de36598
-SUMMARY:Elective: Elective: Podcast Management (Raum D22)
+UID:sked.de36876
+SUMMARY:Master Thesis Coaching DMM27 (Raum Zoom-Konferenz)
 LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Elective: Podcast Management\nUhrzeit: 9:30 - 19:00 Uhr\nDozent: Khesrau Behroz\nRaum: D22\nArt: Elective\nAnmerkung: -
-DTSTART;TZID=Europe/Berlin:20261205T093000
-DTEND;TZID=Europe/Berlin:20261205T190000
+DESCRIPTION:Veranstaltung: Master Thesis Coaching DMM27\nUhrzeit: 14:00 - 16:30 Uhr\nDozent: Prof. Dr. Jens Müller\nRaum: Zoom-Konferenz\nArt: Vorlesung\nAnmerkung: -
+DTSTART;TZID=Europe/Berlin:20270318T140000
+DTEND;TZID=Europe/Berlin:20270318T163000
 PRIORITY:5
 CLASS:PUBLIC
 CATEGORIES:sked.de
@@ -618,91 +618,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
+DTSTAMP:20261218T081502Z
 TRANSP:OPAQUE
 SEQUENCE:0
-UID:sked.de36783
-SUMMARY:Wiederholungsklausur: Wiederholungsklausuren (Raum 210)
+UID:sked.de36606
+SUMMARY:Klausur: Klausur Modul 16 Weiterführende BWL (Raum 205)
 LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Wiederholungsklausuren\nUhrzeit: 9:00 - 10:40 Uhr\nDozent: WIEDERHOLUNGSKLAUSUR\nRaum: 210\nArt: Wiederholungsklausur\nAnmerkung: -
-DTSTART;TZID=Europe/Berlin:20261209T090000
-DTEND;TZID=Europe/Berlin:20261209T104000
-PRIORITY:5
-CLASS:PUBLIC
-CATEGORIES:sked.de
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Erinnerung
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
-TRANSP:OPAQUE
-SEQUENCE:0
-UID:sked.de36822
-SUMMARY:Praxisprojekt 1 M14 (Raum 205) – Check-Ups
-LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Praxisprojekt 1 M14\nUhrzeit: 11:00 - 16:30 Uhr\nDozent: Ulrike Meier\nRaum: 205\nArt: Vorlesung\nAnmerkung: Check-Ups\n• Amal News: 11:00–12:00 Uhr\n• Studio Hamburg: 12:15–13:15 Uhr\n• Mittagspause: 13:15–14:00 Uhr\n• Google: 14:15–15:15 Uhr\n• MIZ: 15:30–16:30 Uhr
-DTSTART;TZID=Europe/Berlin:20261209T110000
-DTEND;TZID=Europe/Berlin:20261209T163000
-PRIORITY:5
-CLASS:PUBLIC
-CATEGORIES:sked.de
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Erinnerung
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
-TRANSP:OPAQUE
-SEQUENCE:0
-UID:sked.de36823
-SUMMARY:Gastgespräche: Kai Diekmann und Christian Stenzel\, Storymachine (Raum 205)
-LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Kai Diekmann und Christian Stenzel\, Storymachine\nUhrzeit: 16:30 - 18:30 Uhr\nDozent: -\nRaum: 205\nArt: Gastgespräche\nAnmerkung: -
-DTSTART;TZID=Europe/Berlin:20261209T163000
-DTEND;TZID=Europe/Berlin:20261209T183000
-PRIORITY:5
-CLASS:PUBLIC
-CATEGORIES:sked.de
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Erinnerung
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
-TRANSP:OPAQUE
-SEQUENCE:0
-UID:sked.de36808
-SUMMARY:Präsentation: Interne Projektpräsentationen (Raum 205)
-LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Interne Projektpräsentationen\nUhrzeit: 9:30 - 16:30 Uhr\nDozent: Prof. Dr. Armin Rott\, Dr. Christian Wellbrock\, Andreas Wrede\nRaum: 205\nArt: Präsentation\nAnmerkung: -
-DTSTART;TZID=Europe/Berlin:20261214T093000
-DTEND;TZID=Europe/Berlin:20261214T163000
-PRIORITY:5
-CLASS:PUBLIC
-CATEGORIES:sked.de
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Erinnerung
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261126T095341Z
-TRANSP:OPAQUE
-SEQUENCE:0
-UID:sked.de36782
-SUMMARY:Klausur: Klausur Modul 13 Medien- und Internettechnik (Raum 205)
-LOCATION:Hamburg Media School\, Finkenau 35\, 22081 Hamburg
-DESCRIPTION:Veranstaltung: Klausur Modul 13 Medien- und Internettechnik\nUhrzeit: 13:00 - 14:00 Uhr\nDozent: KLAUSUR\nRaum: 205\nArt: Klausur\nAnmerkung: -
-DTSTART;TZID=Europe/Berlin:20261216T130000
-DTEND;TZID=Europe/Berlin:20261216T140000
+DESCRIPTION:Veranstaltung: Klausur Modul 16 Weiterführende BWL\nUhrzeit: 10:30 - 12:10 Uhr\nDozent: KLAUSUR\nRaum: 205\nArt: Klausur\nAnmerkung: -
+DTSTART;TZID=Europe/Berlin:20270324T103000
+DTEND;TZID=Europe/Berlin:20270324T121000
 PRIORITY:5
 CLASS:PUBLIC
 CATEGORIES:sked.de
