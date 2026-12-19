@@ -236,6 +236,11 @@ def main() -> None:
     username = os.environ.get("MOODLE_USER")
     password = os.environ.get("MOODLE_PASS")
     ics_url = os.environ.get("ICS_URL")
+    # Optionale Datei im Repo hat Vorrang vor dem Secret (neuer Term-Link).
+    if os.path.exists("ics_url.txt"):
+        file_url = open("ics_url.txt", encoding="utf-8").read().strip()
+        if file_url:
+            ics_url = file_url
 
     if not all([username, password, ics_url]):
         print("Bitte MOODLE_USER, MOODLE_PASS und ICS_URL als Umgebungsvariablen setzen.", file=sys.stderr)
